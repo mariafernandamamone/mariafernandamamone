@@ -30,7 +30,7 @@ Frontend Developer based in Buenos Aires, Argentina, currently completing a Full
 - **[Memory Card Game (OOP)](https://mariafernandamamone.github.io/Memory-Card-Game-OOP/)** — Interactive 6×5 color-matching game built with **ES6+ classes, Drag & Drop API, localStorage, Vite, and Sass**
 - **[RPG Turn-Based Combat Engine](https://github.com/mariafernandamamone/rpg-oop-javascript)** — Turn-based RPG built with **Object-Oriented JavaScript**, abstract classes, inheritance, and encapsulated combat logic
 - **[ConquerBlocks – Multipage Website](https://mariafernandamamone.github.io/ConquerBlocks-Website/index.html)** — Institutional multipage website built with modular **Sass (7-1) architecture** and responsive layouts
-- **[Modern Art Gallery](https://mariafernandamamone.github.io/Modern-Art-Gallery/)** — Multipage editorial website built with **HTML5, CSS Grid, Sass, and Figma SVG exports**
+- **[Modern Art Gallery](https://mariafernandamamone.github.io/CSS-Modern-Art-Gallery/)** — Multipage editorial website built with **HTML5, CSS Grid, Sass, and Figma SVG exports**
 
 ---
 
