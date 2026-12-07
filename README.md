@@ -27,8 +27,8 @@ Frontend Developer based in Buenos Aires, Argentina, currently completing a Full
 
 ### 📌 Featured Work
 - **[Iupi Snacks – Custom E-commerce](https://iupisnaksricosysaludables.com.ar)** — Production e-commerce web application built from scratch with **Vite, Sass, and Vanilla JavaScript**, featuring a dynamic shopping cart and automated WhatsApp order checkout
-- **[Memory Card Game (OOP)]((https://mariafernandamamone.github.io/Memory-Card-Game-OOP/)** — Interactive 6×5 color-matching game built with **ES6+ classes, Drag & Drop API, localStorage, Vite, and Sass**
-- **[RPG Turn-Based Combat Engine](https://github.com/mariafernandamamone)** — Turn-based RPG built with **Object-Oriented JavaScript**, abstract classes, inheritance, and encapsulated combat logic
+- **[Memory Card Game (OOP)](https://mariafernandamamone.github.io/Memory-Card-Game-OOP/)** — Interactive 6×5 color-matching game built with **ES6+ classes, Drag & Drop API, localStorage, Vite, and Sass**
+- **[RPG Turn-Based Combat Engine](https://github.com/mariafernandamamone/rpg-oop-javascript)** — Turn-based RPG built with **Object-Oriented JavaScript**, abstract classes, inheritance, and encapsulated combat logic
 - **[ConquerBlocks – Multipage Website](https://mariafernandamamone.github.io/Conquer-Blocks-Multipage/)** — Institutional multipage website built with modular **Sass (7-1) architecture** and responsive layouts
 - **[Modern Art Gallery](https://mariafernandamamone.github.io/Modern-Art-Gallery/)** — Multipage editorial website built with **HTML5, CSS Grid, Sass, and Figma SVG exports**
 
