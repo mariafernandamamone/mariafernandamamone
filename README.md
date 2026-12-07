@@ -1,37 +1,47 @@
 # Hi, I’m María Fernanda Mamone 👋
 
-Fullstack Developer currently completing a Master’s program in Web Development at **Conquer Blocks Academy**.
-I build interactive web applications, responsive interfaces, and e-commerce solutions with a focus on clean structure, scalable styling, and real-world implementation.
+Frontend Developer based in Buenos Aires, Argentina, currently completing a Fullstack Web Development Master’s program at Conquer Blocks Academy. I build fast, responsive web applications and custom e-commerce solutions with a focus on clean architecture, modular styling, and real-world deployment.
 
-## 🚀 What I Do
+---
 
-- Build responsive interfaces using semantic HTML5, modular Sass (SCSS), and modern tooling (Vite)
-- Develop interactive web applications and modular logic with vanilla JavaScript (ES6+, OOP, DOM manipulation, Browser APIs)
-- Develop, customize, and maintain real-world WordPress websites and WooCommerce e-commerce stores
-- Focus on clean UI, maintainable code, and scalable frontend architecture
+### 🚀 What I Do
+- Build responsive, mobile-first interfaces using semantic **HTML5**, modular **Sass (SCSS 7-1)**, and **Vite**
+- Develop interactive web applications and state-driven logic with **Vanilla JavaScript (ES6+, OOP, DOM & Web Storage APIs)**
+- Architect and deploy custom production websites with automated CI/CD workflows (**GitHub Actions**)
+- Focus on performance, maintainable code, and intuitive user experience
 
-## 🛠 Tech Stack
+---
 
-- **Frontend:** HTML5, CSS3, Sass / SCSS, JavaScript (ES6+, OOP, DOM & Web Storage APIs)
-- **CMS & E-commerce:** WordPress, Elementor, WooCommerce
-- **Tools & Workflow:** Vite, Git, GitHub, GitHub Actions
+### 🛠 Tech Stack
+- **Frontend:** HTML5, CSS3, Sass / SCSS, JavaScript (ES6+, OOP, DOM, Drag & Drop & Web Storage APIs)
+- **Tools & Workflow:** Vite, Git, GitHub, GitHub Actions, Figma
+- **Foundations:** SQL, Java, Linux / CLI
 
-## 🌐 Portfolio
+---
 
-👉 **[Visit my Live Portfolio](https://mariafernandamamone.github.io/Fernanda-Mamone-Portfolio/)**
+### 🌐 Portfolios & Services
+- 👉 **[Technical Developer Portfolio (EN)](https://mariafernandamamone.github.io/Fernanda-Mamone-Portfolio/)** — Interactive projects, architecture, and certifications
+- 👉 **[Servicios de Desarrollo Web (ES)](https://mariafernandamamone.github.io/fernanda-mamone-web/)** — Custom websites and WhatsApp catalogs for local businesses
 
-## 📌 Featured Work
+---
 
-- **[Iupi Snacks – E-commerce](https://iupisnaksricosysaludables.com.ar)** — Real production e-commerce website built from scratch (WordPress + WooCommerce)
-- **[Memory Card Game (OOP)](https://github.com/mariafernandamamone/Memory-Card-Game-OOP)** — Interactive 6×5 color-matching game built with ES6+ classes, Drag & Drop API, `localStorage`, Vite, and Sass ([Live Demo](https://mariafernandamamone.github.io/Memory-Card-Game-OOP/))
-- **[RPG Turn-Based Combat Engine](https://github.com/mariafernandamamone/rpg-oop-javascript)** — Turn-based RPG built with Object-Oriented JavaScript, abstract classes, and inheritance
-- **[Audiophile](https://audiophile.uno)** — E-commerce UI & layout project (WordPress, Elementor & WooCommerce)
-- **[ConquerBlocks – Multipage Website](https://github.com/mariafernandamamone/ConquerBlocks-Website)** — Multipage institutional website built with modular Sass architecture ([Live Demo](https://mariafernandamamone.github.io/ConquerBlocks-Website/))
-- **[CSS Responsive Portfolio](https://github.com/mariafernandamamone/CSS-Responsive-Portfolio)** — Responsive portfolio layout built strictly with HTML5 & CSS3 ([Live Demo](https://mariafernandamamone.github.io/CSS-Responsive-Portfolio/))
+### 📌 Featured Work
+- **[Iupi Snacks – Custom E-commerce](https://iupisnaksricosysaludables.com.ar)** — Production e-commerce web application built from scratch with **Vite, Sass, and Vanilla JavaScript**, featuring a dynamic shopping cart and automated WhatsApp order checkout
+- **[Memory Card Game (OOP)](https://mariafernandamamone.github.io/Memory-Card-Game/)** — Interactive 6×5 color-matching game built with **ES6+ classes, Drag & Drop API, localStorage, Vite, and Sass**
+- **[RPG Turn-Based Combat Engine](https://github.com/mariafernandamamone)** — Turn-based RPG built with **Object-Oriented JavaScript**, abstract classes, inheritance, and encapsulated combat logic
+- **[ConquerBlocks – Multipage Website](https://mariafernandamamone.github.io/Conquer-Blocks-Multipage/)** — Institutional multipage website built with modular **Sass (7-1) architecture** and responsive layouts
+- **[Modern Art Gallery](https://mariafernandamamone.github.io/Modern-Art-Gallery/)** — Multipage editorial website built with **HTML5, CSS Grid, Sass, and Figma SVG exports**
 
-## 📫 Connect with Me
+---
 
-- **Portfolio:** https://mariafernandamamone.github.io/Fernanda-Mamone-Portfolio/
-- **LinkedIn:** https://www.linkedin.com/in/mfmamone/
-- **Telegram:** https://t.me/mfmamone
-- **Email:** [mariafrenchitas@gmail.com](mailto:mariafrenchitas@gmail.com)
+### 🕰️ Previous CMS & E-Commerce Experience (2025)
+*Before transitioning fully to custom-coded frontend architectures, I built, deployed, and maintained production WordPress & WooCommerce websites (managing hosting, SSL, SEO, and custom Elementor layouts):*
+- **Iupi Snacks (v1 – WordPress & WooCommerce)** — Initial production store, migrated and SEO-optimized before refactoring into the current custom Vite/JS web app *(Case study & video demo in my [Portfolio](https://mariafernandamamone.github.io/Fernanda-Mamone-Portfolio/))*
+- **Audiophile E-Commerce** — Full storefront and checkout flow implementation using Hello Elementor and WooCommerce *(Screenshots & walkthrough in my [Portfolio](https://mariafernandamamone.github.io/Fernanda-Mamone-Portfolio/))*
+
+---
+
+### 📫 Connect with Me
+- **LinkedIn:** [linkedin.com/in/mfmamone](https://www.linkedin.com/in/mfmamone/)
+- **Telegram:** [@mfmamone](https://t.me/mfmamone)
+- **Email:** mariafrenchitas@gmail.com
