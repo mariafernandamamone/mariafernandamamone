@@ -6,15 +6,15 @@ Frontend Developer based in Buenos Aires, Argentina, currently completing a Full
 
 ### 🚀 What I Do
 - Build responsive, mobile-first interfaces using semantic **HTML5**, modular **Sass (SCSS 7-1)**, and **Vite**
-- Develop interactive web applications and state-driven logic with **Vanilla JavaScript (ES6+, OOP, DOM & Web Storage APIs)**
+- Develop interactive, data-driven web applications with **Vanilla JavaScript (ES6+, Async/Await, Fetch API, OOP, DOM & Web Storage APIs)**
 - Architect and deploy custom production websites with automated CI/CD workflows (**GitHub Actions**)
-- Focus on performance, maintainable code, and intuitive user experience
+- Focus on performance, maintainable code, and pixel-accurate UI implementation from **Figma**
 
 ---
 
 ### 🛠 Tech Stack
-- **Frontend:** HTML5, CSS3, Sass / SCSS, JavaScript (ES6+, OOP, DOM, Drag & Drop & Web Storage APIs)
-- **Tools & Workflow:** Vite, Git, GitHub, GitHub Actions, Figma
+- **Frontend:** HTML5, CSS3, Sass / SCSS (7-1), JavaScript (ES6+, Async/Await, OOP, DOM, Drag & Drop & Web Storage APIs)
+- **Tools & Workflow:** Vite, Git, GitHub, GitHub Actions, Figma, REST APIs
 - **Foundations:** SQL, Java, Linux / CLI
 
 ---
@@ -27,17 +27,16 @@ Frontend Developer based in Buenos Aires, Argentina, currently completing a Full
 
 ### 📌 Featured Work
 - **[Iupi Snacks – Custom E-commerce](https://iupisnaksricosysaludables.com.ar)** — Production e-commerce web application built from scratch with **Vite, Sass, and Vanilla JavaScript**, featuring a dynamic shopping cart and automated WhatsApp order checkout
+- **[User Management CRUD](https://mariafernandamamone.github.io/user-management-crud/)** — Asynchronous user management app built with **Vanilla JavaScript (ES6+ async/await), REST API integration via Fetch, form validation, and modular Sass**
 - **[Memory Card Game (OOP)](https://mariafernandamamone.github.io/Memory-Card-Game-OOP/)** — Interactive 6×5 color-matching game built with **ES6+ classes, Drag & Drop API, localStorage, Vite, and Sass**
-- **[RPG Turn-Based Combat Engine](https://github.com/mariafernandamamone/rpg-oop-javascript)** — Turn-based RPG built with **Object-Oriented JavaScript**, abstract classes, inheritance, and encapsulated combat logic
+- **[Audiophile – E-commerce](https://mariafernandamamone.github.io/Fernanda-Mamone-Portfolio/)** — Full storefront, product pages, and checkout flow implemented from a **Figma** design system using WordPress, Elementor Pro, and WooCommerce *(Video & mobile walkthrough in my Portfolio)*
 - **[ConquerBlocks – Multipage Website](https://mariafernandamamone.github.io/ConquerBlocks-Website/index.html)** — Institutional multipage website built with modular **Sass (7-1) architecture** and responsive layouts
-- **[Modern Art Gallery](https://mariafernandamamone.github.io/CSS-Modern-Art-Gallery/)** — Multipage editorial website built with **HTML5, CSS Grid, Sass, and Figma SVG exports**
 
 ---
 
 ### 🕰️ Previous CMS & E-Commerce Experience (2025)
 *Before transitioning fully to custom-coded frontend architectures, I built, deployed, and maintained production WordPress & WooCommerce websites (managing hosting, SSL, SEO, and custom Elementor layouts):*
 - **Iupi Snacks (v1 – WordPress & WooCommerce)** — Initial production store, migrated and SEO-optimized before refactoring into the current custom Vite/JS web app *(Case study & video demo in my [Portfolio](https://mariafernandamamone.github.io/Fernanda-Mamone-Portfolio/))*
-- **Audiophile E-Commerce** — Full storefront and checkout flow implementation using Hello Elementor and WooCommerce *(Screenshots & walkthrough in my [Portfolio](https://mariafernandamamone.github.io/Fernanda-Mamone-Portfolio/))*
 
 ---
 
@@ -45,3 +44,4 @@ Frontend Developer based in Buenos Aires, Argentina, currently completing a Full
 - **LinkedIn:** [linkedin.com/in/mfmamone](https://www.linkedin.com/in/mfmamone/)
 - **Telegram:** [@mfmamone](https://t.me/mfmamone)
 - **Email:** mariafrenchitas@gmail.com
+
