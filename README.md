@@ -15,7 +15,6 @@ Frontend Developer based in Buenos Aires, Argentina, currently completing a Full
 ### 🛠 Tech Stack
 - **Frontend:** HTML5, CSS3, Sass / SCSS (7-1), JavaScript (ES6+, Async/Await, OOP, DOM, Drag & Drop & Web Storage APIs)
 - **Tools & Workflow:** Vite, Git, GitHub, GitHub Actions, Figma, REST APIs
-- **Foundations:** SQL, Java, Linux / CLI
 
 ---
 
