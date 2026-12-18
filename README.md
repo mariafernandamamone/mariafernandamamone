@@ -26,10 +26,10 @@ Frontend Developer based in Buenos Aires, Argentina, currently completing a Full
 
 ### 📌 Featured Work
 - **[Iupi Snacks – Custom E-commerce](https://iupisnaksricosysaludables.com.ar)** — Production e-commerce web application built from scratch with **Vite, Sass, and Vanilla JavaScript**, featuring a dynamic shopping cart and automated WhatsApp order checkout
+- **[Sudoku Solver](https://mariafernandamamone.github.io/sudoku-solver-js/)** — Interactive Sudoku game and solver built with **Vanilla JavaScript, Vite, and Sass**, featuring a backtracking algorithm, difficulty levels, real-time validation, timer, and `localStorage` persistence
 - **[User Management CRUD](https://mariafernandamamone.github.io/user-management-crud/)** — Asynchronous user management app built with **Vanilla JavaScript (ES6+ async/await), REST API integration via Fetch, form validation, and modular Sass**
 - **[Memory Card Game (OOP)](https://mariafernandamamone.github.io/Memory-Card-Game-OOP/)** — Interactive 6×5 color-matching game built with **ES6+ classes, Drag & Drop API, localStorage, Vite, and Sass**
 - **[Audiophile – E-commerce](https://mariafernandamamone.github.io/Fernanda-Mamone-Portfolio/)** — Full storefront, product pages, and checkout flow implemented from a **Figma** design system using WordPress, Elementor Pro, and WooCommerce *(Video & mobile walkthrough in my Portfolio)*
-- **[ConquerBlocks – Multipage Website](https://mariafernandamamone.github.io/ConquerBlocks-Website/index.html)** — Institutional multipage website built with modular **Sass (7-1) architecture** and responsive layouts
 
 ---
 
