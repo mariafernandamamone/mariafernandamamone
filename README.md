@@ -2,18 +2,14 @@
 
 Frontend Developer based in Buenos Aires, Argentina, currently completing a Fullstack Web Development Master’s program at Conquer Blocks Academy. I build fast, responsive web applications and custom e-commerce solutions with a focus on clean architecture, modular styling, and real-world deployment.
 
----
+## 🚀 What I Do
+- Build responsive, mobile-first interfaces using semantic HTML5, modular Sass (SCSS 7-1), and Vite
+- Develop interactive, data-driven web applications with JavaScript (ES6+, Async/Await, Fetch API, OOP, DOM & Web Storage APIs) and TypeScript
+- Architect and deploy custom production websites with automated CI/CD workflows (GitHub Actions)
+- Focus on performance, type-safe maintainable code, and pixel-accurate UI implementation from Figma
 
-### 🚀 What I Do
-- Build responsive, mobile-first interfaces using semantic **HTML5**, modular **Sass (SCSS 7-1)**, and **Vite**
-- Develop interactive, data-driven web applications with **Vanilla JavaScript (ES6+, Async/Await, Fetch API, OOP, DOM & Web Storage APIs)**
-- Architect and deploy custom production websites with automated CI/CD workflows (**GitHub Actions**)
-- Focus on performance, maintainable code, and pixel-accurate UI implementation from **Figma**
-
----
-
-### 🛠 Tech Stack
-- **Frontend:** HTML5, CSS3, Sass / SCSS (7-1), JavaScript (ES6+, Async/Await, OOP, DOM, Drag & Drop & Web Storage APIs)
+## 🛠 Tech Stack
+- **Frontend:** HTML5, CSS3, Sass / SCSS (7-1), JavaScript (ES6+, Async/Await, OOP, DOM, Drag & Drop & Web Storage APIs), TypeScript
 - **Tools & Workflow:** Vite, Git, GitHub, GitHub Actions, Figma, REST APIs
 
 ---
